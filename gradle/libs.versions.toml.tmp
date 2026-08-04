@@ -1,0 +1,4 @@
+// libs.versions.toml needs navigation compose added
+[versions]
+navigationCompose = "2.7.7"
+// ... (I need to update libs.versions.toml)
